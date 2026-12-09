@@ -57,7 +57,7 @@ Before attending the training, ensure you have completed the following:
 
 ✅ Access to Automation Cloud environment verified
 
-✅ Downloaded: [**Application Testing ILT - Students.zip**](assets/Files/Application%20Testing%20ILT%20-%20Students.zip) (302.7 KB)
+✅ Downloaded: [**Application Testing ILT - Students.zip**](assets/Files/Application%20Testing%20ILT%20-%20Students.zip) (655.3 KB)
 
 ### Downloads & Resources
 
