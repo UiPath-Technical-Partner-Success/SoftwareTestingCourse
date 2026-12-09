@@ -90,7 +90,7 @@ Go to **Explore API → Quote** to view the available loan quote endpoints, then
 
 **Step 1.  Create a new Test Case** 
 
-✅ Right-click the **APIs** folder in the ILT project
+✅ Right-click the **4.API Testing** folder in the ILT project
 
 ✅ select **Add → Test Case** from the context menu.
 
@@ -199,7 +199,7 @@ In this exercise, you will import an OpenAPI (Swagger) definition into UiPath St
 ![UiBank NS Activity](../assets/images/UiBank%20NS%20Activity.png)
 
 **Step 4.  New Test Case**
-✅ Create a new test case in the APIs folder by following the steps from the previous exercise
+✅ Create a new test case in the **4.API Testing** folder by following the steps from the previous exercise
 
 ✅ Add `APITestData.xlsx` as the test data source.
 
